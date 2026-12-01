@@ -61,8 +61,8 @@
     "kicker": "Stem Fair",
     "points": "8 Points",
     "status": "Dec 2",
-    "contact": "",
-    "details": "",
+    "contact": "Questions about the STEM Fair? Email Nicholas Heinen at njheinen@bluevalleyk12.net.",
+    "details": "Joint Math NHS and Science NHS STEM Fair on Wednesday, December 2nd in the Commons. Student groups run hands-on, interactive booths set up in a U around the room, and kids and families are welcome to walk around, try the activities, and talk with the presenters. The evening runs as an open house with judging happening throughout. Everyone who attends earns 8 points, and each prep day is worth 2 more.",
     "summary": "Joint event between Science and Math NHS on December 2nd in the Commons! Create groups of 3-5 and submit your idea to be approved below!",
     "visible": true,
     "hero_url": "https://rydpwtehxjgmshpaxlbj.supabase.co/storage/v1/object/public/site-assets/upcoming/1794337613884-ba267294-9998-41c7-bf29-2a9fddc6439b.png",
@@ -70,23 +70,50 @@
     "schedule": [
       {
         "time": "Prep Day #1",
-        "label": "November 17, 3-5 pm, Mrs. Zachariah's Room"
+        "label": "November 17, 3-5 pm, Mrs. Zachariah's Room (304)"
       },
       {
         "time": "Prep Day #2",
-        "label": "November 30, 3-5 pm, Mrs. Brown's Room"
+        "label": "November 30, 3-5 pm, Mrs. Brown's Room (511)"
+      },
+      {
+        "time": "4:15 PM",
+        "label": "Groups arrive and start setting up in the Commons"
+      },
+      {
+        "time": "4:30 PM",
+        "label": "Setup finished: tables, materials, and outlets ready"
+      },
+      {
+        "time": "5:00 PM",
+        "label": "Open house begins: doors open to kids and families"
+      },
+      {
+        "time": "5:00-7:00 PM",
+        "label": "Judging happens throughout the evening while groups run their booths"
+      },
+      {
+        "time": "7:00 PM",
+        "label": "Event ends: clean up and tear down your table"
       }
     ],
     "sections": {
       "poster": false,
       "overview": true,
       "schedule": true,
-      "requirements": false
+      "requirements": true
     },
     "nav_label": "Stem Fair",
     "poster_url": "",
     "signup_url": "https://tinyurl.com/bvswstemfair",
-    "requirements": [],
+    "requirements": [
+      "Groups of 3-5 people",
+      "Booth ideas must be approved by administration",
+      "Every booth needs an interactive activity for the kids attending",
+      "No latex: no balloons, gloves, or duct tape",
+      "Arrive by 4:15 PM and be fully set up by 4:30 PM",
+      "Need an outlet? Tell the officers ahead of time so your table can be placed near one"
+    ],
     "signup_label": "Applications open here"
   },
   "events_points": {
