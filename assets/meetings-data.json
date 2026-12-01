@@ -1,5 +1,28 @@
 {
-  "meeting_notes": [],
+  "meeting_notes": [
+    {
+      "id": 2,
+      "links": [
+        {
+          "url": "https://tinyurl.com/decposters",
+          "title": "December Poster Submission",
+          "visible": true,
+          "description": "Submit your January-themed poster (.JPG) by December 18"
+        },
+        {
+          "url": "https://forms.gle/BwypjAqrsYyUuQbx5",
+          "title": "Pi Day Ideas Form",
+          "visible": true,
+          "description": "Share your idea for Pi Day and earn 1 point"
+        }
+      ],
+      "title": "Meeting 3",
+      "created_at": "2026-12-01T18:20:25.474375+00:00",
+      "updated_at": "2026-12-01T18:20:25.474375+00:00",
+      "description": "<ul><li><strong>STEM Fair:</strong> Wednesday, December 2nd, 5-7 PM in the Commons. Prep days are done, so make sure your group is ready. Start showing up by 4:15 and be set up by about 4:30. It is worth 8 points. Reminder: no latex (balloons, gloves, duct tape, etc.).</li><li><strong>T-shirt winner:</strong> The T-shirt design contest winner was announced. Make sure to pay dues to get a T-shirt.</li><li><strong>Posters:</strong> Style your math-related posters for January (winter, new year, snow day). 1 point for submitting, due December 18, and posters must be .JPG files. Examples: riddles, problems, jokes.</li><li><strong>Pi Day:</strong> Planning has started, and we want your ideas. Think about what you have seen in past years and what you would change. Ideas have to work in the Commons. 1 point for a good idea (new, reasonable, or an improvement on a current idea).</li><li><strong>Math game:</strong> Headbands Charades. Tape a sticky note with a math word to your head, then get into groups and give clues to guess it. Play multiple rounds and switch sticky notes.</li><li><strong>Next meeting:</strong> Submit math game ideas on the website. 2 points if your idea is chosen.</li></ul>",
+      "meeting_date": "2026-12-01"
+    }
+  ],
   "current_slides": {
     "embed_url": "https://docs.google.com/presentation/d/e/2PACX-1vRYVHi9bCVMfVzJw5fjLpr3E2IK7oyn5d7mvIJs-tB-4TG2FsZ7xhCNlZrCEhws182vUwA0eaBs2R7z/pub?start=false&loop=false&delayms=3000"
   }
