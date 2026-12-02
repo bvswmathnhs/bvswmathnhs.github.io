@@ -1,7 +1,9 @@
 {
   "meeting_notes": [
     {
-      "id": 2,
+      "meeting_date": "2026-12-01",
+      "title": "Meeting 3",
+      "description": "<strong>STEM Fair: Wednesday, December 2nd, 5-7 PM in the Commons</strong><ul><li>Prep days are done, so make sure your group is ready</li><li>Start showing up by 4:15 and be set up by about 4:30</li><li>8 points for the fair</li><li>Reminder: <strong>no latex</strong> (balloons, gloves, duct tape, etc.)</li></ul><strong>T-shirt winner</strong><ul><li>The T-shirt design contest winner was announced</li><li>Pay your dues to get a T-shirt</li></ul><strong>Posters (January)</strong><ul><li>Theme: winter, new year, snow day</li><li>1 point for submitting, due <strong>December 18</strong></li><li>Submit as a .JPG</li><li>Ideas: riddles, problems, jokes</li><li>Submit at <a href=\"https://tinyurl.com/decposters\">tinyurl.com/decposters</a></li></ul><strong>Pi Day ideas</strong><ul><li>Planning has started and we want your ideas</li><li>Think about what you have seen in past years and what you would change</li><li>Ideas have to work in the Commons</li><li>1 point for a good idea (new, reasonable, or an improvement on a current idea)</li><li>Submit at <a href=\"https://tinyurl.com/mnhsPiDayIdeas\">tinyurl.com/mnhsPiDayIdeas</a></li></ul><strong>Math game: Headbands Charades</strong><ul><li>Tape a sticky note with a math word to your head</li><li>Get into groups and give clues to guess it</li><li>Play multiple rounds and switch sticky notes</li><li>Submit math game ideas on the website for the next meeting (2 points if yours is chosen)</li></ul>",
       "links": [
         {
           "url": "https://docs.google.com/presentation/d/e/2PACX-1vQJ7LXiGWCl6kCzbuHfbng3rGr7HOdoQAY8BmgmPsOg0Nw0b6tRhZMTEdspROANW-LnN7jj85mTy1fV/pub?start=false&loop=false&delayms=3000",
@@ -21,12 +23,7 @@
           "visible": true,
           "description": "Share your idea for Pi Day and earn 1 point"
         }
-      ],
-      "title": "Meeting 3",
-      "created_at": "2026-12-01T18:20:25.474375+00:00",
-      "updated_at": "2026-12-01T18:24:30.528506+00:00",
-      "description": "<strong>STEM Fair: Wednesday, December 2nd, 5-7 PM in the Commons</strong><ul><li>Prep days are done, so make sure your group is ready</li><li>Start showing up by 4:15 and be set up by about 4:30</li><li>8 points for the fair</li><li>Reminder: <strong>no latex</strong> (balloons, gloves, duct tape, etc.)</li></ul><strong>T-shirt winner</strong><ul><li>The T-shirt design contest winner was announced</li><li>Pay your dues to get a T-shirt</li></ul><strong>Posters (January)</strong><ul><li>Theme: winter, new year, snow day</li><li>1 point for submitting, due <strong>December 18</strong></li><li>Submit as a .JPG</li><li>Ideas: riddles, problems, jokes</li><li>Submit at <a href=\"https://tinyurl.com/decposters\">tinyurl.com/decposters</a></li></ul><strong>Pi Day ideas</strong><ul><li>Planning has started and we want your ideas</li><li>Think about what you have seen in past years and what you would change</li><li>Ideas have to work in the Commons</li><li>1 point for a good idea (new, reasonable, or an improvement on a current idea)</li><li>Submit at <a href=\"https://tinyurl.com/mnhsPiDayIdeas\">tinyurl.com/mnhsPiDayIdeas</a></li></ul><strong>Math game: Headbands Charades</strong><ul><li>Tape a sticky note with a math word to your head</li><li>Get into groups and give clues to guess it</li><li>Play multiple rounds and switch sticky notes</li><li>Submit math game ideas on the website for the next meeting (2 points if yours is chosen)</li></ul>",
-      "meeting_date": "2026-12-01"
+      ]
     }
   ],
   "current_slides": {
