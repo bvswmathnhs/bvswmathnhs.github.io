@@ -7,9 +7,9 @@
       "description": "Information + Links for STEM Fair available below and STEM fair tab!"
     },
     {
-      "tag": "Vote",
-      "title": "Vote for T-Shirt",
-      "description": "Vote for your favorite Math NHS T-Shirt!"
+      "tag": "Posters",
+      "title": "December Posters",
+      "description": "January-themed posters are due December 18. Submit as a .JPG!"
     }
   ],
   "poster": {
@@ -166,15 +166,15 @@
       {
         "title": "T-Shirt Design Contest",
         "images": [],
-        "kicker": "Happening Now",
-        "link_url": "https://docs.google.com/forms/d/e/1FAIpQLSd4BYPARoaqzxafpLJXs1Dmgtj6lYgjCQT1j8RAdYD4wdgm1Q/viewform",
-        "link_label": "Submission form",
+        "kicker": "Winner announced",
+        "link_url": "",
+        "link_label": "",
         "description": "At the start of each year, members submit designs and earn bonus points for winning or placing as a runner-up. The winning design decides what we wear to every event for the rest of the year."
       },
       {
         "title": "Math Posters",
         "images": [],
-        "kicker": "Coming soon",
+        "kicker": "Monthly",
         "link_url": "posters.html",
         "link_label": "See poster guidelines →",
         "description": "Members create clever math problems, brain teasers, and jokes to decorate the math hallways and give everyone something worth stopping to solve."
@@ -251,14 +251,14 @@
       "description": "Pick up to 3 types of STEM careers that you would like to hear from during a Math NHS Meeting!"
     },
     {
-      "url": "tinyurl.com/mnhsTShirt",
-      "title": "T-Shirt Design Vote",
-      "description": "Vote for your favorite T-Shirt Design!"
+      "url": "tinyurl.com/mnhsPiDayIdeas",
+      "title": "Pi Day Ideas",
+      "description": "Share your idea for Pi Day and earn 1 point!"
     },
     {
       "url": "https://bvk12.schoolcashonline.com/Fee/Details/8560/573/False/True",
       "title": "Club Dues",
-      "description": "Pay your Math NHS required club dues by October 9th!"
+      "description": "Pay your Math NHS required club dues to get your T-shirt!"
     },
     {
       "url": "https://docs.google.com/forms/d/e/1FAIpQLScflNFj45Z8GxKia2yVphw944GQa-3uiyezBQm7x9AzTdzOHA/viewform?usp=dialog",
