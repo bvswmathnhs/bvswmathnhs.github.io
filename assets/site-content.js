@@ -338,8 +338,19 @@
     if (slider && Array.isArray(data.announcements) && data.announcements.length) {
       slider.replaceChildren();
       data.announcements.forEach((item, index) => {
-        const slide = document.createElement("div");
+        // Slide is a link if it has an explicit link_url; announcements tagged/titled "poster" default to posters.html.
+        const slideLink = safeSiteLink(item.link_url) || (/poster/i.test(`${item.tag || ""} ${item.title || ""}`) ? "posters.html" : "");
+        const slide = document.createElement(slideLink ? "a" : "div");
         slide.className = `slide${index === 0 ? " active" : ""}`;
+        if (slideLink) {
+          slide.href = slideLink;
+          slide.style.textDecoration = "none";
+          slide.style.cursor = "pointer";
+          if (slideLink.startsWith("https://")) {
+            slide.target = "_blank";
+            slide.rel = "noopener";
+          }
+        }
         const tag = document.createElement("span");
         tag.className = "tag";
         tag.textContent = item.tag || "Update";
